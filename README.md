@@ -32,6 +32,22 @@ reason.name; // "AbortError"
 const timeout = new DOMException("Download timed out", "TimeoutError");
 ```
 
+## Events
+
+With [`Event`](pkg/event) and [`EventTarget`](pkg/eventtarget) installed, your scripts can send and listen for events:
+
+```js
+const app = new EventTarget();
+let ready = false;
+
+app.addEventListener("ready", () => {
+  ready = true;
+});
+
+app.dispatchEvent(new Event("ready"));
+ready; // true
+```
+
 ## Compatibility
 
-SWA is in early development and currently supports `DOMException`. We use [Web Platform Tests](https://web-platform-tests.org/), the same test suite browser developers use, to check how closely SWA matches browser behavior.
+SWA is in early development. We use [Web Platform Tests](https://web-platform-tests.org/), the same test suite browser developers use, to check how closely SWA matches browser behavior.

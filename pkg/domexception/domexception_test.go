@@ -10,12 +10,11 @@ import (
 )
 
 func TestWPT(t *testing.T) {
-	const dir = "webidl/ecmascript-binding/es-exceptions/"
 	wpt.Suite{
 		Root:    os.DirFS("../../test/testdata/wpt"),
-		Pattern: dir + "DOMException-*.any.js",
+		Pattern: "webidl/ecmascript-binding/es-exceptions/DOMException-*.any.js",
 		ExpectedFailures: map[string]wpt.Expectation{
-			dir + "DOMException-stack-accessor.any.js": {
+			"DOMException-stack-accessor.any.js": {
 				Reason: "Sobek provides stack as an own data property instead of an Error.prototype accessor.",
 				Tests: []string{
 					"DOMException instance does not have an own stack property",
