@@ -3,3 +3,9 @@
 - Use [Web Platform Tests (WPT)](https://github.com/web-platform-tests/wpt) as the reference for Web API conformance.
 - Consult [Go Project Layout](https://github.com/golang-standards/project-layout) for repository layout guidance.
 - Add tests alongside new APIs. Run `go test ./...` once Go packages exist.
+
+## Agent skills
+
+- **Issue tracker:** GitHub Issues. See `docs/agents/issue-tracker.md`.
+- **Triage labels:** Default Matt Pocock labels. See `docs/agents/triage-labels.md`.
+- **Domain docs:** Single-context layout. See `docs/agents/domain.md`.
