@@ -1,0 +1,2 @@
+# Preserve upstream Web Platform Tests byte for byte on every platform.
+test/testdata/wpt/** -text
